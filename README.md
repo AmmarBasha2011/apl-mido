@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة mido للغة APL
 
 ملفات ورسائل MIDI. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mido`.
